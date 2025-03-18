@@ -79,19 +79,20 @@ align-items: center;
 .subtitle, .title, .description{
   color: white;
 }
-h3{
+
+.subtitle{
 position: relative;
 bottom: 190px;
 font-size: 30px;
 
 }
 
-h1{
+.title{
   position: relative;
   bottom: 160px;
   font-size: 100px;
 }
-h2{
+.description{
   position: relative;
   bottom: 120px;
   text-align: center;
@@ -109,4 +110,51 @@ h2{
 
 .card__img{
   width: 600px;
+
+}
+
+.cards{
+  display: flex;
+
+  width: 70%;
+  margin: 60px auto;
+
+}
+.text{
+  margin-left: 40px;
+}
+.about{
+  font-size: 17px;
+  font-family: sans-serif;
+  color: deepskyblue;
+
+}
+.discover{
+  font-size: 60px;
+  color: navy;
+  margin-top: 10px;
+  font-weight: 800;
+}
+.lorem{
+  margin-top: 10px;
+  font-size: 15px;
+  color: darkgrey;
+}
+.ipsum{
+  margin-top: 10px;
+  font-size: 15px;
+  color: darkgrey;
+}
+
+.icons{
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+}
+i, span{
+  color: deepskyblue;
+  font-size: 20px;
+}
+span{
+  margin-right: 35px;
 }
